@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Echoes of the Lost Isles</title></head>
+<body><canvas id="game" aria-label="Echoes of the Lost Isles 3D game"></canvas>
+<div id="vignette"></div>
+<div id="hud" class="hidden">
+  <div class="hud-top"><div class="brand-mini">✦ ECHOES <span>OF THE LOST ISLES</span></div><div class="hud-right"><span id="island-label"></span><span id="clock-label">☀ Dawn</span></div></div>
+  <div class="hud-left"><div class="bar-row"><span>♥</span><div class="bar"><i id="health-fill"></i></div><small id="health-text">100</small></div><div class="bar-row"><span>✦</span><div class="bar stamina"><i id="stamina-fill"></i></div><small>STAMINA</small></div><div class="stats"><span id="coin-label">◈ 0</span><span id="rank-label">CASTAWAY</span></div></div>
+  <div id="quest-card"><div class="eyebrow">CURRENT QUEST</div><div id="quest-title"></div><div id="quest-detail"></div></div>
+  <div id="compass"><div class="compass-ring">N</div><div id="compass-arrow">◆</div><div id="compass-distance"></div></div>
+  <div id="ability">F <span id="ability-name">Spirit pulse</span></div>
+  <div id="interact" class="hidden"><b>E</b><span id="interact-label"></span></div>
+  <div id="hint">WASD move · Mouse orbit · E interact · Q journal · M map · Esc pause</div>
+</div>
+<div id="toast"></div>
+<div id="dialogue" class="hidden"><div class="portrait" id="portrait">✦</div><div class="dialogue-body"><div class="eyebrow" id="speaker"></div><p id="dialogue-text"></p><div id="dialogue-actions"></div></div></div>
+<div id="overlay" class="overlay">
+  <div class="menu-art"><div class="moon"></div><div class="island-shape one"></div><div class="island-shape two"></div><div class="island-shape three"></div><div class="stars">✦　✧　　　✦　　　　✧　　✦</div></div>
+  <div class="menu-content"><div class="eyebrow gold">A WORLD WAITING TO REMEMBER</div><h1>ECHOES <em>of the</em><br>LOST ISLES</h1><p>Explore forgotten islands. Uncover ancient secrets.<br>Restore a lost civilization.</p><div id="menu-buttons"></div><div class="menu-footer">A cozy third-person adventure · Made with wonder</div></div>
+</div>
+<div id="panel" class="panel hidden"><div class="panel-inner"><button id="panel-close" class="close" aria-label="Close">✕</button><div id="panel-body"></div></div></div>
+<script type="module" src="/src/main.ts"></script></body></html>
