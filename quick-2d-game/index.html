@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#122c3b">
+  <title>Lumi's Lantern — A Lost Isles Mini Game</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand"><span class="brand-mark">✦</span><div><small>THE LOST ISLES PRESENTS</small><h1>Lumi's Lantern</h1></div></div>
+      <div class="header-side">A tiny adventure in three acts</div>
+    </header>
+    <section class="stage" aria-label="Lumi's Lantern game">
+      <canvas id="game" width="960" height="600" aria-label="Top-down game world"></canvas>
+      <div class="hud" id="hud" hidden>
+        <div class="hud-top"><div class="pill" id="islandName">DRIFTWOOD BAY</div><div class="pill">✦ <span id="sparkCount">0 / 0</span> sparks</div><div class="pill">♥ <span id="health">3</span></div><div class="pill">◈ <span id="score">0</span></div></div>
+        <div class="hud-bottom"><div class="dash"><span>DASH</span><div class="dash-track"><i id="dashFill"></i></div><span id="dashHint">SPACE</span></div><span id="clock">00:00</span></div>
+        <div id="message" class="message"></div>
+      </div>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <span class="eyebrow" id="panelEyebrow">A LOST ISLES MINI GAME</span>
+          <h2 id="panelTitle">Light the way home.</h2>
+          <p id="panelText">Guide Lumi across three islands. Gather every lost spark, dodge the shadows, then enter the glowing gate.</p>
+          <button id="primaryButton">BEGIN ADVENTURE <span>→</span></button>
+          <div class="controls"><b>WASD</b> or <b>ARROWS</b> move <span>·</span> <b>SPACE</b> dash through shadows <span>·</span> <b>ESC</b> pause</div>
+        </div>
+      </div>
+    </section>
+    <footer><span>Collect all sparks to open the gate.</span><span>Original canvas art & sound · No downloads needed</span></footer>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
