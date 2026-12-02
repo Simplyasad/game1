@@ -13,8 +13,6 @@ npm run dev
 
 Open the local URL printed by Vite (normally [http://localhost:5173/](http://localhost:5173/)). For a production build, run `npm run build`, then `npm run preview`.
 
-The development server started for this session is at [http://127.0.0.1:5173/](http://127.0.0.1:5173/).
-
 ## GitHub Pages
 
 Pushing the `main` branch runs [the Pages deployment workflow](.github/workflows/pages.yml). In the repository's **Settings → Pages**, set **Source** to **GitHub Actions**. Vite sets the correct repository subpath during that workflow; local development continues to use `/`.
