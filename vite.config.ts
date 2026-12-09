@@ -14,6 +14,7 @@ export default defineConfig({
         lumi: resolve(projectRoot, 'quick-2d-game/index.html'),
         bumper: resolve(projectRoot, 'bumper-kart/index.html'),
         canyon: resolve(projectRoot, 'canyon-courier/index.html'),
+        lens: resolve(projectRoot, 'last-lens/index.html'),
       },
     },
   },

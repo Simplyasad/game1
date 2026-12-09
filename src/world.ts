@@ -85,7 +85,7 @@ function mushroom(scale=1):THREE.Group {
   for(let i=0;i<5;i++){const a=i*6.28/5;g.add(mesh(geometry.ball,mat(0xffe6c3),Math.sin(a)*.65,2.18,Math.cos(a)*.65,.13,.08,.13));}
   g.scale.setScalar(scale);return g;
 }
-function crystalCluster():THREE.Group {
+export function crystalCluster():THREE.Group {
   const g=new THREE.Group(),blue=mat(0x79e8f0,0x48c1dc),violet=mat(0xa99fe8,0x7668c6);
   for(let i=0;i<5;i++){const a=i*6.28/5,r=i%2?.45:.8;const c=mesh(geometry.oct,i%2?violet:blue,Math.sin(a)*r,.8,Math.cos(a)*r,.38,1.5+(i%3)*.48,.38);c.rotation.z=Math.sin(a)*.2;g.add(c);}
   return g;
