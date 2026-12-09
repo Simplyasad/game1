@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17172f" />
+    <meta name="description" content="A bright, fast 2D bumper kart arena game. Bounce rivals, grab turbo, and top the scoreboard." />
+    <title>BUMP! CITY — 2D Bumper Kart</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="masthead">
+        <div class="brand"><span class="brand-icon">✳</span><div><span class="eyebrow">A TINY ARCADE ORIGINAL</span><h1>BUMP! <em>CITY</em></h1></div></div>
+        <div class="header-note">THE ARENA IS YOUR PLAYGROUND <span>↘</span></div>
+      </header>
+      <section class="cabinet" aria-label="Bump City game">
+        <canvas id="game" width="960" height="600" aria-label="Top-down bumper kart arena"></canvas>
+        <div class="hud" id="hud" hidden>
+          <div class="hud-chip clock"><span class="chip-label">TIME</span><strong id="time">1:00</strong></div>
+          <div class="scoreboard" id="scoreboard"></div>
+          <div class="hud-chip boost-meter"><span class="chip-label">TURBO</span><span class="meter"><span id="boostFill"></span></span><strong id="boostText">READY</strong></div>
+        </div>
+        <div class="toast" id="toast" hidden></div>
+        <div class="overlay" id="overlay">
+          <div class="poster">
+            <div class="poster-top"><span class="ticket">★ ONE-MINUTE MAYHEM ★</span><span class="poster-number">01 / 01</span></div>
+            <div class="poster-graphic" aria-hidden="true"><div class="wheel wheel-left"></div><div class="wheel wheel-right"></div><div class="toy-kart"><span>✦</span></div><div class="impact">BUMP!</div></div>
+            <h2 id="panelTitle">Own the arena.</h2>
+            <p id="panelText">Smash into rival karts to score. Grab lightning bolts for turbo. Finish the minute on top!</p>
+            <button id="primaryButton" type="button">START YOUR ENGINES <span>↗</span></button>
+            <div class="controls"><span><b>WASD</b> or <b>ARROWS</b> drive</span><i></i><span><b>SPACE</b> turbo</span><i></i><span><b>ESC</b> pause</span></div>
+          </div>
+        </div>
+        <div class="touch-controls" id="touchControls" hidden><div class="touch-pad" id="touchPad"><div class="pad-knob" id="padKnob"></div></div><button type="button" id="touchBoost">TURBO<br>⚡</button></div>
+      </section>
+      <footer><span>DRIVE • BOUNCE • REPEAT</span><span>THE FLOOR IS YOURS, CHAMP.</span></footer>
+    </main>
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>

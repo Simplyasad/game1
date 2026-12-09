@@ -12,6 +12,7 @@ export default defineConfig({
       input: {
         main: resolve(projectRoot, 'index.html'),
         lumi: resolve(projectRoot, 'quick-2d-game/index.html'),
+        bumper: resolve(projectRoot, 'bumper-kart/index.html'),
       },
     },
   },
