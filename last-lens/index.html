@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#111827" />
-  <meta name="description" content="A three-chamber 3D light puzzle in a forgotten observatory. Rotate the lenses and return the stars to the sky." />
+  <meta name="description" content="A nine-chamber 3D observatory adventure. Explore, collect shards, evade shadows, and restore the stars." />
   <title>The Last Lens — A 3D Observatory Puzzle</title>
   <link rel="stylesheet" href="./style.css" />
 </head>
@@ -20,34 +20,38 @@
         <canvas id="game" aria-label="Interactive 3D observatory with rotating mirrors"></canvas>
         <div class="corner-label">THE NORTHSTAR OBSERVATORY <span>—</span> EST. ∞</div>
         <div class="beam-state" id="beamState"><span class="status-dot"></span><span id="beamText">BEAM OFFLINE</span></div>
-        <div class="canvas-tip" id="canvasTip">DRAG TO ORBIT <span>·</span> SCROLL TO ZOOM <span>·</span> CLICK A LENS TO TURN IT</div>
+        <div class="canvas-tip" id="canvasTip">WASD / ARROWS MOVE <span>·</span> E INTERACT <span>·</span> SPACE PULSE <span>·</span> DRAG TO ORBIT</div>
+        <div class="action-prompt" id="prompt" aria-live="polite"></div>
+        <div class="touch-controls"><div class="dpad"><button data-move="KeyW">▲</button><div><button data-move="KeyA">◀</button><button data-move="KeyS">▼</button><button data-move="KeyD">▶</button></div></div><div class="touch-actions"><button id="interactButton">TURN / USE</button><button id="pulseButton">✦ PULSE</button></div></div>
         <div class="overlay" id="overlay">
           <div class="intro-card">
             <div class="card-top"><span class="card-star">✦</span><span id="fieldNote">FIELD NOTES / 001</span></div>
             <div class="orbit-art" aria-hidden="true"><span class="orbit-one"></span><span class="orbit-two"></span><span class="orbit-core">✧</span><span class="orbit-glint">✦</span></div>
             <div class="chapter-kicker" id="panelKicker">A QUIET WORLD AWAITS</div>
             <h2 id="panelTitle">Bring back the stars.</h2>
-            <p id="panelText">The observatory has gone dark. Turn its glass lenses to guide the blue beam through each chamber and relight the constellation.</p>
+            <p id="panelText">The observatory has gone dark. Explore its chambers, gather light shards, turn the lenses, and carry the stars home.</p>
             <button class="primary" id="panelButton" type="button">ENTER THE OBSERVATORY <span>↗</span></button>
-            <div class="card-controls">CLICK a lens to rotate <i>·</i> DRAG to orbit <i>·</i> 1–4 to turn lenses</div>
+            <div class="card-controls">WASD / ARROWS move <i>·</i> E interact <i>·</i> SPACE pulse <i>·</i> DRAG orbit</div>
           </div>
         </div>
       </section>
       <aside class="instrument-panel">
-        <div class="panel-heading"><span>INSTRUMENT PANEL</span><span>✦ 03 CHAMBERS</span></div>
-        <div class="stage-number" id="stageNumber">01 <span>/ 03</span></div>
+        <div class="panel-heading"><span>INSTRUMENT PANEL</span><span>✦ 09 CHAMBERS</span></div>
+        <div class="stage-number" id="stageNumber">01 <span>/ 09</span></div>
         <h2 id="stageTitle">First Light</h2>
         <p class="stage-description" id="stageDescription">One lens, one missing star. Find where the beam wants to go.</p>
+        <div class="adventure-vitals" id="vitals">♥ ♥ ♥ <span>SHARDS 0/0 · PULSE READY</span></div>
+        <p class="adventure-objective" id="objective">Find Lens A and turn it.</p>
         <div class="stat-row"><div><span class="stat-label">ROTATIONS</span><strong id="moves">00</strong></div><div><span class="stat-label">TIME</span><strong id="time">00:00</strong></div></div>
-        <div class="section-label"><span>TURN THE LENSES</span><span>↘</span></div>
+        <div class="section-label"><span>NEARBY LENSES</span><span>↘</span></div>
         <div id="mirrorButtons" class="mirror-buttons"></div>
         <div class="panel-actions"><button id="undoButton" type="button">↶ Undo</button><button id="resetButton" type="button">⟲ Reset</button><button id="hintButton" type="button">✧ Hint</button></div>
         <div class="hint" id="hint" hidden></div>
         <div class="lumi-note"><span class="lumi-symbol">✧</span><p><b>Lumi says</b><br><span id="lumiText">The first ray is always the easiest to follow.</span></p></div>
       </aside>
     </div>
-    <footer><span>✦ BUILT FROM THE LOST ISLES' PROCEDURAL CRYSTALS &amp; LUMI</span><span>THREE.JS · 3D LIGHT PUZZLE</span></footer>
+    <footer><span>✦ BUILT FROM THE LOST ISLES' PROCEDURAL CRYSTALS &amp; LUMI</span><span>THREE.JS · 3D ADVENTURE</span></footer>
   </main>
-  <script type="module" src="./game.js"></script>
+  <script type="module" src="./adventure.js"></script>
 </body>
 </html>
