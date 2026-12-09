@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#35443b" />
+    <meta name="description" content="A hand-crafted 2D desert platformer. Collect the lost letters and deliver them to the canyon train." />
+    <title>Canyon Courier — A Tiny Desert Adventure</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="masthead">
+        <div class="seal" aria-hidden="true">✉</div>
+        <div class="titleblock"><div class="kicker">SPECIAL DELIVERY · VOL. 01</div><h1>Canyon <em>Courier</em></h1></div>
+        <div class="header-stamp">THE LONG WAY<br>IS THE GOOD WAY <span>✳</span></div>
+      </header>
+      <section class="frame" aria-label="Canyon Courier game">
+        <canvas id="game" width="960" height="600" aria-label="Side-scrolling desert platform game"></canvas>
+        <div id="hud" class="hud" hidden>
+          <div class="hud-card"><span class="hud-label">LETTERS FOUND</span><strong id="letters">0 / 5</strong></div>
+          <div class="hud-card hearts"><span class="hud-label">ROBOT HEARTS</span><strong id="hearts">♥ ♥ ♥</strong></div>
+          <div class="hud-card time"><span class="hud-label">ON THE ROAD</span><strong id="timer">00:00</strong></div>
+        </div>
+        <div id="notice" class="notice" hidden></div>
+        <div id="overlay" class="overlay">
+          <div class="card">
+            <div class="card-top"><span>THE CANYON POST</span><span>EST. SOMEWHERE</span></div>
+            <div class="stamp-art" aria-hidden="true"><span class="sun">✳</span><span class="ridge ridge-back"></span><span class="ridge ridge-front"></span><span class="tiny-bot">▣</span><span class="postmark">EXPRESS<br>DELIVERY</span></div>
+            <div class="card-copy"><span class="issue">A LITTLE JOURNEY WEST</span><h2 id="panelTitle">The mail must go through.</h2><p id="panelText">Hop across the canyon, gather five lost letters, and deliver them to the train. Mind the cacti and the gaps!</p></div>
+            <button id="primaryButton" type="button">BEGIN DELIVERY <span>→</span></button>
+            <div class="controls"><span><b>A / D</b> or <b>← →</b> move</span><span><b>SPACE / W / ↑</b> jump</span><span><b>ESC</b> pause</span></div>
+          </div>
+        </div>
+        <div id="touchControls" class="touch-controls" hidden><div><button id="leftButton" type="button" aria-label="Move left">←</button><button id="rightButton" type="button" aria-label="Move right">→</button></div><button id="jumpButton" type="button" aria-label="Jump">JUMP ↑</button></div>
+      </section>
+      <footer><span>NO ROAD TOO LONG. NO LETTER LEFT BEHIND.</span><span>HAND DRAWN IN THE DUST ✳</span></footer>
+    </main>
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>

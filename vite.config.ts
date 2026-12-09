@@ -13,6 +13,7 @@ export default defineConfig({
         main: resolve(projectRoot, 'index.html'),
         lumi: resolve(projectRoot, 'quick-2d-game/index.html'),
         bumper: resolve(projectRoot, 'bumper-kart/index.html'),
+        canyon: resolve(projectRoot, 'canyon-courier/index.html'),
       },
     },
   },
